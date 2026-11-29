@@ -90,7 +90,7 @@ jobs:
       - rke2-deploy
     needs: build-test-and-push
     environment:
-      name: inji-certify-dev
+      name: inji-certify-cdpi
 
     steps:
       - name: Configure Kubernetes access
